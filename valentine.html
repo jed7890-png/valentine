@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <style>
+        body {
+            background: #ffe6e9;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: #d61a5f;
+            margin-top: 30px;
+        }
+        #heart {
+            font-size: 80px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 15px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        img {
+            width: 250px;
+            border-radius: 20px;
+            margin: 10px;
+        }
+        #message {
+            font-size: 18px;
+            color: #333;
+            margin-top: 20px;
+        }
+        a {
+            color: #d61a5f;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="heart">❤️</div>
+
+    <!-- PHOTOS -->
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+
+    <h1>
+        Will you officially be my Valentine FOREVER,
+        <br>
+        Dr Therisanyo Wendy Phetso Rachaba? 💖
+    </h1>
+
+    <button onclick="yesClick()">Yes 💖</button>
+    <button id="noBtn">No 😢</button>
+
+    <p id="message"></p>
+
+    <!-- MUSIC -->
+    <audio id="loveMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function yesClick() {
+            document.getElementById("message").innerHTML = `
+                You make my life better every day!! ❤️<br>
+                And yeah bonus point — YOU made me realise that I have really
+                <strong>GORGEOUS ribs</strong> 😛
+                <br><br>
+
+                <a href="https://pookiebook.app/books/281?in_app=true"
+                   target="_blank">
+                   Click here for something special 💌
+                </a>
+
+                <br><br>
+
+                <img
+                  src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://pookiebook.app/books/281?in_app=true"
+                  alt="QR Code">
+            `;
+
+            document.getElementById("loveMusic").play();
+        }
+
+        const noBtn = document.getElementById("noBtn");
+
+        noBtn.addEventListener("mouseover", function () {
+            noBtn.style.position = "absolute";
+            noBtn.style.left = Math.random() * 80 + "vw";
+            noBtn.style.top = Math.random() * 80 + "vh";
+        });
+    </script>
+
+</body>
+</html>
